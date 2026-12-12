@@ -30,16 +30,30 @@ pip install -r requirements.txt
 jupyter notebook fine_tune_test.ipynb
 ```
 
+Après l'entraînement et la fusion, classer une tâche en ligne de commande :
+
+```bash
+python inference.py "Le paiement échoue avec une erreur 500 depuis ce matin"
+```
+
 GPU recommandé (Colab T4 : passer à `Qwen/Qwen2.5-0.5B-Instruct` si la mémoire manque).
 
 ## Structure
 
 ```
 ├── fine_tune_test.ipynb   # notebook complet
+├── inference.py           # inférence avec le modèle fusionné
+├── src/
+│   └── evaluation.py      # prédiction, parsing JSON, métriques
 ├── data/
 │   ├── train.jsonl        # 24 exemples
 │   └── val.jsonl          # 7 exemples
-└── requirements.txt
+├── requirements.txt
+└── LICENSE
 ```
 
 > Les poids (adaptateur, modèle fusionné, checkpoints) ne sont pas versionnés.
+
+## Licence
+
+MIT, voir [LICENSE](LICENSE).
