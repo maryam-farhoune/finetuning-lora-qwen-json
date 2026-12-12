@@ -1,0 +1,8 @@
+adaptateur/
+modele_fusionne/
+checkpoints/
+sortie/
+__pycache__/
+.ipynb_checkpoints/
+*.safetensors
+.venv/
